@@ -1,0 +1,55 @@
+# ── Local-only folder: API keys (local/.env), generated packs, scratch ─────
+local/
+
+# ── Runtime app state — personal learning progress, gitignored (never shipped) ──
+# The app writes review/variation state here per-device; data/.gitkeep preserves the dir.
+/data/*.json
+
+# ── Dependencies ───────────────────────────────────────────────────────────
+/node_modules
+/.pnp
+.pnp.*
+
+# ── Next.js / build output ─────────────────────────────────────────────────
+/.next/
+/out/
+/build
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# ── Capacitor native shell (M3) — generated per-machine via `npx cap add android` ──
+# The android/ project is regenerated from capacitor.config.ts + the web build, like node_modules.
+# Signing keys are SECRETS — never commit a keystore.
+/android/
+/ios/
+*.keystore
+*.jks
+
+# ── Testing ────────────────────────────────────────────────────────────────
+/coverage
+
+# ── Generated client-app data (M2: built by `npm run app:data`, not committed) ──
+/public/pack.json
+/public/app-config.json
+/public/reviews.seed.json
+
+# ── Python (any local tooling/probes) ──────────────────────────────────────
+.venv/
+__pycache__/
+*.pyc
+
+# ── Env / secrets ──────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── One-off local scripts ───────────────────────────────────────────────────
+scripts/
+
+# ── Deploy / misc ──────────────────────────────────────────────────────────
+.vercel
+.DS_Store
+Thumbs.db
+*.pem
+npm-debug.log*
